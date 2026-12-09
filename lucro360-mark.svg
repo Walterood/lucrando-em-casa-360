@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Marca Lucrando em Casa 360 graus">
+  <rect width="64" height="64" rx="19" fill="#173d34"/>
+  <path d="M19 41.5V22h5.3v14.8h9.1v4.7H19Z" fill="#fffefa"/>
+  <path d="M41.7 17.5c-5.8 2.8-9.3 6.5-10.2 11.2-.6 3 .5 5.7 3.1 7.2 2.7 1.7 6.1.8 8.4-1.8 3.4-3.8 3.8-10.3-1.3-16.6Z" fill="#dce8a9"/>
+  <path d="M33 36.1c2.7-3.5 5.1-6.2 8.5-8.5" fill="none" stroke="#173d34" stroke-linecap="round" stroke-width="2.2"/>
+  <circle cx="45.5" cy="45.5" r="2" fill="#b8794e"/>
+</svg>
